@@ -4,7 +4,7 @@ const recLightTheme: ThemeDefinition = {
     dark: false,
     colors: {
         background: '#efefef',
-        surface: '#00FF00',
+        surface: 'rgba(0, 170, 162, 1)',
     }
 }
 

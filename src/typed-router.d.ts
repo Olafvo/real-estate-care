@@ -38,6 +38,34 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
+    '/assigned': RouteRecordInfo<
+      '/assigned',
+      '/assigned',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/completed': RouteRecordInfo<
+      '/completed',
+      '/completed',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/knowledge': RouteRecordInfo<
+      '/knowledge',
+      '/knowledge',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
+    '/settings': RouteRecordInfo<
+      '/settings',
+      '/settings',
+      Record<never, never>,
+      Record<never, never>,
+      | never
+    >,
   }
 
   /**
@@ -54,6 +82,38 @@ declare module 'vue-router/auto-routes' {
     'src/pages/index.vue': {
       routes:
         | '/'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/pages/assigned.vue': {
+      routes:
+        | '/assigned'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/pages/completed.vue': {
+      routes:
+        | '/completed'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/pages/knowledge.vue': {
+      routes:
+        | '/knowledge'
+      views:
+        | never
+      pathParamNames:
+        | never
+    }
+    'src/pages/settings.vue': {
+      routes:
+        | '/settings'
       views:
         | never
       pathParamNames:
