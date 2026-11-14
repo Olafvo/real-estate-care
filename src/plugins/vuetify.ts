@@ -8,10 +8,13 @@ import { createVuetify } from 'vuetify'
 import '@mdi/font/css/materialdesignicons.css'
 import 'vuetify/styles'
 
+import { themes } from '@/themes'
+
 export default createVuetify({
   theme: {
-    defaultTheme: 'system',
+    defaultTheme: 'recLightTheme',
     utilities: false,
+    themes,
   },
   display: {
     mobileBreakpoint: 'md',

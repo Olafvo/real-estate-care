@@ -1,6 +1,14 @@
-<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M261.126 140.65L164.624 307.732L256.001 466L377.028 256.5L498.001 47H315.192L261.126 140.65Z" fill="#1697F6"/>
-<path d="M135.027 256.5L141.365 267.518L231.64 111.178L268.731 47H256H14L135.027 256.5Z" fill="#AEDDFF"/>
-<path d="M315.191 47C360.935 197.446 256 466 256 466L164.624 307.732L315.191 47Z" fill="#1867C0"/>
-<path d="M268.731 47C76.0026 47 141.366 267.518 141.366 267.518L268.731 47Z" fill="#7BC6FF"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 295 295" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-30,-54)">
+        <g id="Layer1">
+            <g transform="matrix(4.16667,0,0,4.16667,126.343,193.991)">
+                <path d="M0,10.455L12.323,-1.888L24.561,10.357L22.674,12.25L12.323,1.907L1.887,12.343L0,10.455Z" style="fill:rgb(24,44,53);fill-rule:nonzero;"/>
+            </g>
+            <g transform="matrix(4.16667,0,0,4.16667,46.4192,201.275)">
+                <path d="M0,-0.005L31.504,31.493L63.017,-0.005L31.504,-31.518L0,-0.005ZM-3.769,-0.005L31.504,-35.286L66.797,-0.005L31.504,35.281L-3.769,-0.005Z" style="fill:rgb(24,44,53);fill-rule:nonzero;"/>
+            </g>
+        </g>
+    </g>
 </svg>
