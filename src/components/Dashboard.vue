@@ -4,7 +4,7 @@
             alt="Placeholder logo"
             class="mb-4"
             height="150"
-            src="@/assets/LogoTextH.svg"
+            src="@/assets/LogoTextV.svg"
         />
     </v-container>
 </template>

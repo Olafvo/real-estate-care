@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="295" height="295" viewBox="0 0 295 295"
+     xmlns="http://www.w3.org/2000/svg">
+
+    <g transform="translate(-30,-54)">
+
+        <!-- Inner chevron -->
+        <g transform="matrix(4.16667,0,0,4.16667,126.343,193.991)">
+            <path
+                d="M0,10.455L12.323,-1.888L24.561,10.357L22.674,12.25L12.323,1.907L1.887,12.343L0,10.455Z"
+                fill="#182C35"
+                stroke="#FFFFFF"
+                stroke-width="1.6"
+                stroke-linejoin="round"/>
+        </g>
+
+        <!-- Outer diamond -->
+        <g transform="matrix(4.16667,0,0,4.16667,46.4192,201.275)">
+            <path
+                d="M0,-0.005L31.504,31.493L63.017,-0.005L31.504,-31.518L0,-0.005ZM-3.769,-0.005L31.504,-35.286L66.797,-0.005L31.504,35.281L-3.769,-0.005Z"
+                fill="#182C35"
+                fill-rule="nonzero"
+                stroke="#FFFFFF"
+                stroke-width="1.6"
+                stroke-linejoin="round"/>
+        </g>
+
+    </g>
+</svg>

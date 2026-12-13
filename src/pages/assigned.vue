@@ -1,6 +1,6 @@
 <template>
-    <v-container>
-        <h1>Assigned Reports</h1>
+    <v-container class="d-flex justify-center align-center">
+        <div>Assigned Reports</div>
     </v-container>
 </template>
 
