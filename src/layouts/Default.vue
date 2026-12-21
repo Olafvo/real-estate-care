@@ -1,6 +1,6 @@
 <script lang="ts" setup>
-import DesktopLayout from '@/layouts/DesktopLayout.vue';
-import MobileLayout from '@/layouts/MobileLayout.vue';
+import MobileNav from '@/components/MobileNav.vue';
+import DesktopNav from '@/components/DesktopNav.vue';
 
 import { useDisplay } from 'vuetify'
 
@@ -18,6 +18,11 @@ const { mobile } = useDisplay()
             </v-toolbar-title>
         </v-app-bar>
 
-        <MobileLayout v-if="mobile" />
-        <DesktopLayout v-else />
+        <MobileNav v-if="mobile" />
+        <DesktopNav v-else />
+
+        <v-main class="relative z-1">
+            <RouterView />
+        </v-main>
+
 </template>

@@ -1,11 +1,7 @@
-<script setup lang="ts">
+<script lang="ts" setup>
 </script>
 
 <template>
-    <v-main>
-        <RouterView />
-    </v-main>
-
     <v-bottom-navigation>
         <v-btn to="/assigned" value="assigned">
             <v-icon>mdi-book-outline</v-icon>

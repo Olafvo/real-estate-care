@@ -1,4 +1,4 @@
-<script setup lang="ts">
+<script lang="ts" setup>
 </script>
 
 <template>
@@ -10,12 +10,4 @@
             <v-list-item prepend-icon="mdi-cog" link to="/settings" title="Instellingen"></v-list-item>
         </v-list>
     </v-navigation-drawer>
-    <v-main>
-        <RouterView />
-    </v-main>
-
 </template>
-
-<style scoped>
-
-</style>
