@@ -3,6 +3,7 @@ import MobileNav from '@/components/MobileNav.vue';
 import DesktopNav from '@/components/DesktopNav.vue';
 
 import { useDisplay } from 'vuetify'
+import { RouterLink } from 'vue-router';
 
 const { mobile } = useDisplay()
 
@@ -11,10 +12,9 @@ const { mobile } = useDisplay()
 <template>
         <v-app-bar app flat class="bg-transparent">
             <v-toolbar-title>
-                <picture>
-                    <source srcset="@/assets/LogoTextH.svg" media="(max-width: 600px)" />
+                <RouterLink to="/" class="inline-block">
                     <img class="h-[40px] max-w-[220px] object-contain block" src="@/assets/LogoTextH.svg" alt="Real Estate Care" />
-                </picture>
+                </RouterLink>
             </v-toolbar-title>
         </v-app-bar>
 
