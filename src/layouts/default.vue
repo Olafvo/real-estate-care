@@ -10,7 +10,6 @@ const { mobile } = useDisplay()
 <template>
     <v-layout>
         <v-app-bar app class="toolbar" flat>
-            <img src="@/assets/WaveTop.svg" alt="Header Background" class="toolbar-wave" />
             <v-toolbar-title>
                 <picture>
                     <source srcset="@/assets/LogoTextH.svg" media="(max-width: 600px)" />
