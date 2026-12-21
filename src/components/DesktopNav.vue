@@ -1,13 +1,11 @@
 <script lang="ts" setup>
+    import { navItems } from '@/navigation.ts';
 </script>
 
 <template>
     <v-navigation-drawer expand-on-hover permanent rail>
         <v-list density="compact" nav>
-            <v-list-item prepend-icon="mdi-book-outline" link to="/assigned" title="Toegewezen Rapportages"></v-list-item>
-            <v-list-item prepend-icon="mdi-book-check" link to="/completed" title="Afgeronde Rapportages"></v-list-item>
-            <v-list-item prepend-icon="mdi-bookshelf" link to="/knowledge" title="Kennisbank"></v-list-item>
-            <v-list-item prepend-icon="mdi-cog" link to="/settings" title="Instellingen"></v-list-item>
+            <v-list-item v-for="item in navItems" :key="item.to" :prepend-icon="item.icon" :link="true" :to="item.to" :title="item.title"></v-list-item>
         </v-list>
     </v-navigation-drawer>
 </template>

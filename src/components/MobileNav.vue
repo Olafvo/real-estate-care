@@ -1,22 +1,11 @@
 <script lang="ts" setup>
+    import { navItems } from '@/navigation.ts';
 </script>
 
 <template>
     <v-bottom-navigation>
-        <v-btn to="/assigned" value="assigned">
-            <v-icon>mdi-book-outline</v-icon>
-        </v-btn>
-
-        <v-btn to="/completed" value="completed">
-            <v-icon>mdi-book-check</v-icon>
-        </v-btn>
-
-        <v-btn to="/knowledge" value="knowledge">
-            <v-icon>mdi-bookshelf</v-icon>
-        </v-btn>
-
-        <v-btn to="/settings" value="settings">
-            <v-icon>mdi-cog</v-icon>
+        <v-btn v-for="item in navItems" :key="item.to" :to="item.to" :value="item.title">
+            <v-icon>{{ item.icon }}</v-icon>
         </v-btn>
     </v-bottom-navigation>
 </template>
