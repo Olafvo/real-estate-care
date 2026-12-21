@@ -1,48 +1,23 @@
 <script lang="ts" setup>
-import DesktopLayout from '@/layouts/DesktopLayout.vue'
-import MobileLayout from '@/layouts/MobileLayout.vue'
+import DesktopLayout from '@/layouts/DesktopLayout.vue';
+import MobileLayout from '@/layouts/MobileLayout.vue';
 
 import { useDisplay } from 'vuetify'
 
 const { mobile } = useDisplay()
+
 </script>
 
 <template>
-    <v-layout>
-        <v-app-bar app class="toolbar" flat>
+        <v-app-bar app flat color="transparent">
             <v-toolbar-title>
                 <picture>
                     <source srcset="@/assets/LogoTextH.svg" media="(max-width: 600px)" />
-                    <img class="toolbar-logo" src="@/assets/LogoTextH.svg" alt="Real Estate Care" />
+                    <img class="h-[40px] max-w-[220px] object-contain block" src="@/assets/LogoTextH.svg" alt="Real Estate Care" />
                 </picture>
             </v-toolbar-title>
         </v-app-bar>
 
         <MobileLayout v-if="mobile" />
         <DesktopLayout v-else />
-
-    </v-layout>
 </template>
-
-<style scoped>
-.toolbar {
-    background-color: transparent;
-}
-
-.toolbar-wave {
-    position: absolute;
-    top: 0;
-    right: 0;
-    height: 100%;
-    object-fit: fill;
-    pointer-events: none;
-    z-index: -1;
-}
-
-.toolbar-logo {
-    height: 40px;
-    max-width: 220px;
-    object-fit: contain;
-    display: block;
-}
-</style>

@@ -9,6 +9,7 @@ import Page from '@/components/Page.vue';
         alt="Real Estate Care Logo"
         class="mb-4"
         height="150"
+        width="150"
         src="@/assets/LogoTextV.svg"
     />
   </Page>

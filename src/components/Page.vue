@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <v-container fluid class="flex justify-center items-center min-h-dvh" max-width="900">
+    <v-container fluid class="flex flex-col justify-center items-center" max-width="900">
         <slot />
     </v-container>
 </template>
