@@ -21,7 +21,7 @@ const { mobile } = useDisplay()
         <MobileNav v-if="mobile" />
         <DesktopNav v-else />
 
-        <v-main class="relative z-1">
+        <v-main class="relative z-1 flex flex-col">
             <RouterView />
         </v-main>
 
