@@ -9,7 +9,7 @@ const { mobile } = useDisplay()
 </script>
 
 <template>
-        <v-app-bar app flat color="transparent">
+        <v-app-bar app flat class="bg-transparent">
             <v-toolbar-title>
                 <picture>
                     <source srcset="@/assets/LogoTextH.svg" media="(max-width: 600px)" />

@@ -14,6 +14,3 @@ import Page from '@/components/Page.vue';
     />
   </Page>
 </template>
-
-<script lang="ts" setup>
-</script>

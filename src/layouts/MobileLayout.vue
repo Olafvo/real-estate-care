@@ -6,7 +6,7 @@
         <RouterView />
     </v-main>
 
-    <v-bottom-navigation app position="fixed">
+    <v-bottom-navigation>
         <v-btn to="/assigned" value="assigned">
             <v-icon>mdi-book-outline</v-icon>
         </v-btn>
