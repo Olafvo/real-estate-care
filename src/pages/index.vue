@@ -1,11 +1,18 @@
+<script setup lang="ts">
+import Page from '@/components/Page.vue';
+
+</script>
+
 <template>
-  <Dashboard />
+  <Page>
+    <v-img
+        alt="Real Estate Care Logo"
+        class="mb-4"
+        height="150"
+        src="@/assets/LogoTextV.svg"
+    />
+  </Page>
 </template>
 
 <script lang="ts" setup>
-  import Dashboard from '@/components/Dashboard.vue';
 </script>
-
-<style scoped>
-
-</style>

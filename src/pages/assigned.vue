@@ -1,8 +1,11 @@
+<script lang="ts" setup>
+import Page from '@/components/Page.vue';
+import PageHeader from '@/components/PageHeader.vue';
+</script>
+
 <template>
-    <v-container class="d-flex justify-center align-center">
-        <div>Assigned Reports</div>
-    </v-container>
+    <Page>
+        <PageHeader title="Toegewezen Rapportages" />
+    </Page>
 </template>
 
-<script lang="ts" setup>
-</script>

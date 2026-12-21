@@ -1,8 +1,11 @@
+<script lang="ts" setup>
+import Page from '@/components/Page.vue';
+import PageHeader from '@/components/PageHeader.vue';
+</script>
+
 <template>
-    <v-container>
-        <h1>Knowledge Base</h1>
-    </v-container>
+    <Page>
+        <PageHeader title="Kennisbank" />
+    </Page>
 </template>
 
-<script lang="ts" setup>
-</script>
